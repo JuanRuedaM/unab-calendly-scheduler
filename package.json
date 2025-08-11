@@ -1,0 +1,16 @@
+{
+    "name": "unab-calendly-automation",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node --env-file=.env index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "playwright": "1.54.2"
+    }
+}
